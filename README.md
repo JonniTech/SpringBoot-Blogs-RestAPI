@@ -488,8 +488,8 @@ You can change these values in [application.properties](/home/tervux/Downloads/b
 ### Clone and Run
 
 ```bash
-git clone <your-repository-url>
-cd blog-restapi
+git clone https://github.com/JonniTech/SpringBoot-Blogs-RestAPI.git
+cd SpringBoot-Blogs-RestAPI
 ./mvnw spring-boot:run
 ```
 
