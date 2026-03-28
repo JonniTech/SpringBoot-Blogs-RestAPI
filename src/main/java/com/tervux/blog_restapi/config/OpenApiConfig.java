@@ -22,8 +22,8 @@ public class OpenApiConfig {
                         .version("1.0")
                         .description("Spring Boot Blog REST API with PostgreSQL, JWT Authentication, and Role-based Authorization")
                         .contact(new Contact()
-                                .name("Ghost-Coder")
-                                .email("ghostcoder@gmail.com")))
+                                .name("NYAGANYA")
+                                .email("nyaganyamalima31@gmail.com")))
                 .addSecurityItem(new SecurityRequirement().addList(SECURITY_SCHEME_NAME))
                 .components(new Components()
                         .addSecuritySchemes(SECURITY_SCHEME_NAME,
